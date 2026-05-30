@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">UMBB MobGuide</string>
+    <string name="welcome_title">Welcome to UMBB MobGuide</string>
+    <string name="welcome_hero_title">Welcome to UMBB</string>
+    <string name="university_full_name">M\'hamed Bougara University - Boumerdes</string>
+    <string name="discover_campus_title">Discover Your Campus</string>
+    <string name="featured_section_title">What\'s New</string>
+    <string name="news_title">University News</string>
+    <string name="news_subtitle">Stay updated with the latest events at UMBB.</string>
+    <string name="app_intro_short">Explore faculties, access academic resources, and stay connected with university life in Boumerdes.</string>
+    <string name="app_description">M\'Hamed BOUGARA University of Boumerdès was established in 1998...</string>
+    <string name="btn_faculties">Explore Faculties</string>
+    <string name="btn_exit">Exit Application</string>
+    <string name="footer_map">Map</string>
+    <string name="footer_email">Contact</string>
+    <string name="footer_phone">Call</string>
+    <string name="title_faculties">Our Faculties</string>
+    <string name="university_logo_desc">University Logo</string>
+
+    <string name="campus">The major stages in the creation of the university are as follows:
+
+1964: Establishment of the African Center for Hydrocarbons and Textiles (CAHT).
+1973: Restructuring of CAHT into INHC (Hydrocarbons and Chemistry) and INIL (Light Industries).
+1980: Creation of INELEC (Electrical and Electronic Engineering) and INGM (Mechanical Engineering).
+1998: Establishment of the university through the merger of six national institutes.
+2002–2005: Creation of the Faculties of Law, and Economic and Commercial Sciences.</string>
+
+    <string name="igee_name">Institute of Electrical and Electronic Engineering (IGEE)</string>
+    <string name="igee_desc">The Institute of Electrical and Electronic Engineering (IGEE) in Algeria is a higher education institution specialized in training engineers in electrical, electronic, and related technological fields. It provides a strong scientific and technical background combined with practical training to prepare students for industrial and technological challenges.
+
+The institute focuses on innovation, research, and applied engineering, aiming to produce highly qualified engineers capable of contributing to sectors such as energy, telecommunications, automation, and industrial systems.\n\n
+• <b>Dept. of Electrical Engineering</b>\nPower systems, renewable energy, and smart grids.\n\n
+• <b>Dept. of Electronic Engineering</b>\nElectronic systems, automation, and instrumentation.\n\n
+• <b>Dept. of Telecommunications</b>\nWireless communications, signal processing, and optical networks.</string>
+
+    <string name="ingm_name">Institute of Civil Engineering and Architecture (INGM)</string>
+
+    <string name="ingm_desc">The Institute of Civil Engineering and Architecture (INGM) is a higher education institution dedicated to training engineers and architects in the fields of infrastructure, construction, water resources, and urban development. It provides a strong scientific and technical foundation combined with practical and design-oriented training to meet modern engineering challenges.
+
+The institute develops skilled professionals capable of designing, building, and managing sustainable infrastructure and urban environments.
+
+• <b>Dept. of Civil Engineering</b>\nStructural engineering, geotechnics, construction materials, and building technology.\n\n
+• <b>Dept. of Hydraulics</b>\nWater resources management, hydraulic engineering, sanitation systems, and irrigation networks.\n\n
+• <b>Dept. of Architecture</b>\nArchitectural design, urban planning, landscape design, and heritage conservation.</string>
+
+    <string name="inh_name">Faculty of Hydrocarbons and Chemistry (FHC)</string>
+    <string name="inh_desc">The Faculty of Hydrocarbons and Chemistry (FHC) is a world-renowned institution for training and research in the energy sector. It provides high-level expertise through four specialized departments:\n\n
+• <b>Dept. of Drilling and Mechanics of Petroleum Sites</b>\nDrilling, Production, and Reservoir Engineering.\n\n
+• <b>Dept. of Refining and Petrochemistry</b>\nRefining, Petrochemistry, and Gas Processing.\n\n
+• <b>Dept. of Process Engineering</b>\nChemical and Process Engineering.\n\n
+• <b>Dept. of Transport and Hydrocarbon Equipment</b>\nPipeline and Maritime Transport, Maintenance, and Distribution.</string>
+
+    <string name="inim_name">Faculty of Sciences (FS)</string>
+    <string name="inim_desc">The Faculty of Sciences is a pillar of UMBB, dedicated to excellence in teaching and research across diverse scientific fields. It offers high-level training in Computer Science, Mathematics, Physics, Chemistry, and Biology, preparing students for the challenges of tomorrow\'s technology and innovation.\n\n<b>Academic Structure:</b>\n\n• <b>Department of Computer Science</b>\nSpecializations: Computer Science, Information Systems, Software Engineering, Networks and Distributed Systems.\n\n• <b>Department of Mathematics</b>\nSpecializations: Mathematics, Applied Mathematics, Operations Research.\n\n• <b>Department of Physics</b>\nSpecializations: Physics, Medical Physics, Materials Physics.\n\n• <b>Department of Chemistry</b>\nSpecializations: Chemistry, Organic Chemistry, Analytical Chemistry, Physical Chemistry.\n\n• <b>Department of Biology</b>\nSpecializations: Biology, Microbiology, Biotechnology, Ecology and Environment.</string>
+
+    <string name="btn_explore_depts">Explore Departments</string>
+    <string name="title_departments">Departments</string>
+
+    <!-- FS Departments -->
+    <string name="dept_cs">Department of Computer Science</string>
+    <string name="dept_cs_desc">The Department of Computer Science aims to train highly qualified students in the fields of information and communication technology. It provides a solid theoretical foundation supported by practical work, helping students acquire technical, analytical, and creative skills. It also prepares graduates for integration into the labor market and contribution to technological development.\n\n<b>Specializations:</b>\n\n• <b>Computer Science</b>\n• <b>Information Systems</b>\n• <b>Software Engineering</b>\n• <b>Networks and Distributed Systems</b></string>
+
+    <string name="dept_math">Department of Mathematics</string>
+    <string name="dept_math_desc">The Department of Mathematics provides a rigorous education in pure and applied mathematics. It focuses on developing logical reasoning, problem-solving skills, and mathematical modeling.\n\n<b>Specializations:</b>\n\n• <b>Mathematics</b>\n• <b>Applied Mathematics</b>\n• <b>Operations Research</b></string>
+
+    <string name="dept_physics">Department of Physics</string>
+    <string name="dept_physics_desc">The Department of Physics explores the fundamental laws of nature and their applications in technology.\n\n<b>Specializations:</b>\n\n• <b>Physics</b>\n• <b>Medical Physics</b>\n• <b>Materials Physics</b></string>
+
+    <string name="dept_chemistry">Department of Chemistry</string>
+    <string name="dept_chemistry_desc">The Department of Chemistry provides training in the study of matter, its properties, and transformations.\n\n<b>Specializations:</b>\n\n• <b>Chemistry</b>\n• <b>Organic Chemistry</b>\n• <b>Analytical Chemistry</b>\n• <b>Physical Chemistry</b></string>
+
+    <string name="dept_biology">Department of Biology</string>
+    <string name="dept_biology_desc">The Department of Biology focuses on the study of living organisms and their environments.\n\n<b>Specializations:</b>\n\n• <b>Biology</b>\n• <b>Microbiology</b>\n• <b>Biotechnology</b>\n• <b>Ecology and Environment</b></string>
+
+    <!-- IGEE Departments -->
+
+    <string name="dept_electrical">Department of Electrical Engineering</string>
+    <string name="dept_electrical_desc">Focuses on the production, transmission, distribution, and efficient management of electrical energy, with an emphasis on modern and sustainable power systems.\n\n<b>Specializations:</b>\n\n• Power Systems Engineering\n• Renewable Energy Systems\n• Electrical Networks and Grids\n• High Voltage Engineering</string>
+
+    <string name="dept_electronics">Department of Electronic Engineering</string>
+    <string name="dept_electronics_desc">Deals with the design and development of advanced electronic systems used in industrial, embedded, and automated applications.\n\n<b>Specializations:</b>\n\n• Electronic Systems Design\n• Automation and Control\n• Control Systems Engineering\n• Measurement and Instrumentation</string>
+
+    <string name="dept_telecom">Department of Telecommunications</string>
+    <string name="dept_telecom_desc">Specializes in modern communication systems, focusing on signal processing, data transmission, and advanced networking technologies.\n\n<b>Specializations:</b>\n\n• Telecommunications Engineering\n• Wireless Communication Systems\n• Optical Fiber Communications\n• Signal and Image Processing</string>
+
+    <!-- INGM Departments -->
+    <string name="dept_civil">Department of Civil Engineering</string>
+    <string name="dept_civil_desc">Focuses on the design, construction, and maintenance of essential infrastructure that supports modern society.\n\n<b>Specializations:</b>\n\n• Civil Engineering\n• Structural Engineering\n• Geotechnics and Soil Mechanics\n• Construction Materials and Technology</string>
+
+    <string name="dept_hydraulic">Department of Hydraulics</string>
+    <string name="dept_hydraulic_desc">Specialized in the sustainable management of water resources and hydraulic infrastructure systems.\n\n<b>Specializations:</b>\n\n• Hydraulic Engineering\n• Water Resources Management\n• Sanitary and Environmental Engineering\n• Irrigation and Drainage Systems</string>
+
+    <string name="dept_architecture">Department of Architecture</string>
+    <string name="dept_architecture_desc">Combines creativity, technical knowledge, and sustainability to design functional and aesthetic built environments.\n\n<b>Specializations:</b>\n\n• Architecture Design\n• Urban Planning\n• Architectural Design and Modeling\n• Heritage Conservation and Restoration</string>
+    <!-- FHC Departments -->
+    <string name="dept_drilling">Dept. of Drilling and Mechanics of Petroleum Sites</string>
+    <string name="dept_drilling_desc">The Department of Drilling provides high-level technical training for the upstream sector of the oil and gas industry.\n\n<b>Specializations:</b>\n\n• <b>Petroleum Engineering</b>\n• <b>Drilling Engineering</b>\n• <b>Production Engineering</b>\n• <b>Reservoir Engineering</b></string>
+
+    <string name="dept_refining">Dept. of Refining and Petrochemistry</string>
+    <string name="dept_refining_desc">Focuses on transforming raw hydrocarbons into valuable energy products and chemical feedstocks.\n\n<b>Specializations:</b>\n\n• <b>Refining</b>\n• <b>Petrochemistry</b>\n• <b>Gas Processing</b></string>
+
+    <string name="dept_process_eng">Dept. of Process Engineering</string>
+    <string name="dept_process_eng_desc">Prepares students to design and manage industrial-scale physical and chemical transformation processes.\n\n<b>Specializations:</b>\n\n• <b>Petrochemistry</b>\n• <b>Process Engineering</b>\n• <b>Chemical Engineering</b></string>
+
+    <string name="dept_transport_equip">Dept. of Transport and Hydrocarbon Equipment</string>
+    <string name="dept_transport_equip_desc">Focuses on safe and efficient logistics, storage, and infrastructure for energy resources.\n\n<b>Specializations:</b>\n\n• <b>Pipeline Transport</b>\n• <b>Maritime Transport</b>\n• <b>Equipment Maintenance</b>\n• <b>Storage and Distribution</b></string>
+
+</resources>

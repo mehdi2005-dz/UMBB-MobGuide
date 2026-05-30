@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">UMBB MobGuide</string>
+
+    <string name="welcome_hero_title">Bienvenue sur UMBB MobGuide</string>
+    <string name="discover_campus_title">Découvrez votre campus</string>
+    <string name="featured_section_title">À la Une</string>
+    <string name="news_title">Actualités Universitaires</string>
+    <string name="news_subtitle">Restez informé des derniers événements à l\'UMBB.</string>
+    <string name="app_intro_short">Explorez les facultés, accédez aux ressources académiques et restez connecté avec la vie universitaire à Boumerdès.</string>
+    <string name="app_description">L’Université M\'Hamed BOUGARA de Boumerdès a été créée en 1998 par le décret exécutif n°98-189 du 02 juin 1998 sur la base du regroupement de six (6) Instituts Nationaux dont la création remonte aux années 60-70 et 80 (Hydrocarbures (INH), Génie Electrique et Electronique (INELEC), Génie Mécanique (INGM), Matériaux de Construction (INMC), Industries Manufacturières (INIM) et Industries Alimentaires (INIA)).</string>
+    <string name="btn_faculties">Explorer les Facultés</string>
+    <string name="btn_exit">Quitter l\'Application</string>
+    <string name="title_faculties">Nos Facultés</string>
+    <string name="campus">Les étapes majeures de création de l\'université sont les suivantes :\n\n
+1964 : Création du Centre Africain des Hydrocarbures et du Textile (CAHT).\n\n
+1973 : Restructuration du CAHT en INHC (Hydrocarbures et Chimie) et INIL (Industries Légères).\n\n
+1980 : Création de l\'INELEC (Génie Électrique et Électronique) et de l\'INGM (Génie Mécanique).\n\n
+1998 : Création de l\'université par le regroupement des six instituts nationaux.\n\n
+2002-2005 : Création des Facultés de Droit, des Sciences Économiques et Commerciales.</string>
+
+    <string name="igee_name">Institute of Electrical and Electronic Engineering (IGEE)</string>
+    <string name="igee_desc">The Institute of Electrical and Electronic Engineering (IGEE) en Algérie est un établissement d’enseignement supérieur spécialisé dans la formation d’ingénieurs dans les domaines de l’électricité, de l’électronique et des technologies associées. Il offre une solide formation scientifique et technique combinée à une formation pratique afin de préparer les étudiants aux défis industriels et technologiques.
+
+L’institut met l’accent sur l’innovation, la recherche et l’ingénierie appliquée, dans le but de former des ingénieurs hautement qualifiés capables de contribuer à des secteurs tels que l’énergie, les télécommunications, l’automatisation et les systèmes industriels..\n\n
+• <b>Dept. de Génie Électrique</b>\nSystèmes électriques, énergies renouvelables et réseaux intelligents..\n\n
+• <b>Dept. de Génie Électronique</b>\nSystèmes électroniques, automatisation et instrumentation.\n\n
+• <b>Dept. de Télécommunications</b>\nCommunications sans fil, traitement du signal et réseaux optiques..</string>
+
+    <string name="ingm_name">Institut de Génie Civil et d’Architecture (INGM)</string>
+
+    <string name="ingm_desc">L’Institut de Génie Civil et d’Architecture (INGM) est un établissement d’enseignement supérieur dédié à la formation d’ingénieurs et d’architectes dans les domaines des infrastructures, de la construction, des ressources en eau et de l’aménagement urbain. Il offre une formation scientifique et technique solide, complétée par des enseignements pratiques et de conception.
+
+L’institut forme des professionnels capables de concevoir, réaliser et gérer des infrastructures durables et des environnements urbains modernes.
+
+• <b>Département de Génie Civil</b>\nGénie des structures, géotechnique, matériaux de construction et technologies du bâtiment.\n\n
+• <b>Département d’Hydraulique</b>\nGestion des ressources en eau, génie hydraulique, assainissement et réseaux d’irrigation.\n\n
+• <b>Département d’Architecture</b>\nConception architecturale, urbanisme, aménagement paysager et conservation du patrimoine.</string>
+
+    <string name="inh_name">Faculté des Hydrocarbures et de la Chimie (FHC)</string>
+    <string name="inh_desc">La Faculté des Hydrocarbures et de la Chimie (FHC) est une institution de renommée mondiale pour la formation et la recherche dans le secteur de l\'énergie. Elle fournit une expertise de haut niveau à travers quatre départements spécialisés :\n\n
+• <b>Dép. de Forage et Mécanique des Chantiers Pétroliers</b>\nIngénierie de forage, de production et des réservoirs.\n\n
+• <b>Dép. de Raffinage et Pétrochimie</b>\nRaffinage, pétrochimie et traitement du gaz.\n\n
+• <b>Dép. de Génie des Procédés</b>\nGénie chimique et des procédés.\n\n
+• <b>Dép. de Transport et Équipements des Hydrocarbures</b>\nTransport par pipeline et maritime, maintenance et distribution.</string>
+
+    <string name="inim_name">Faculté des Sciences</string>
+    <string name="inim_desc">La Faculté des Sciences est un pôle académique dédié à l’enseignement et à la recherche dans les disciplines scientifiques fondamentales et appliquées. Elle vise à former des étudiants dotés de solides connaissances théoriques et de compétences pratiques, capables de comprendre, analyser et résoudre des problématiques complexes dans divers domaines scientifiques.
+
+    La faculté propose des formations variées couvrant des spécialités telles que les mathématiques, l’informatique, la physique, la chimie et d’autres sciences. Elle met l’accent sur la rigueur scientifique, l’esprit critique et l’innovation, tout en encourageant la recherche et le développement.
+
+        Grâce à un encadrement de qualité et à des infrastructures adaptées (laboratoires, équipements scientifiques, etc.), la Faculté des Sciences prépare ses étudiants à poursuivre des études avancées ou à intégrer efficacement le monde professionnel dans des secteurs variés.</string>
+    <string name="btn_explore_depts">Explorer les Départements</string>
+    <string name="title_departments">Départements</string>
+    <string name="footer_map">Carte</string>
+    <string name="footer_email">Contact</string>
+    <string name="footer_phone">Appel</string>
+
+    <!-- Department strings -->
+    <!-- Départements IGEE -->
+    <string name="dept_electrical">Département de Génie Électrique</string>
+    <string name="dept_electrical_desc">Se concentre sur la production, le transport, la distribution et la gestion efficace de l’énergie électrique, avec un accent sur les systèmes énergétiques modernes et durables.\n\n<b>Spécialités :</b>\n\n• Génie des systèmes électriques\n• Énergies renouvelables\n• Réseaux électriques\n• Haute tension</string>
+
+    <string name="dept_electronics">Département de Génie Électronique</string>
+    <string name="dept_electronics_desc">Traite de la conception et du développement de systèmes électroniques avancés utilisés dans les domaines industriels, embarqués et automatisés.\n\n<b>Spécialités :</b>\n\n• Conception de systèmes électroniques\n• Automatique et contrôle\n• Systèmes de commande\n• Instrumentation et mesure</string>
+
+    <string name="dept_telecom">Département des Télécommunications</string>
+    <string name="dept_telecom_desc">Spécialisé dans les systèmes de communication modernes, avec un accent sur le traitement du signal, la transmission de données et les réseaux avancés.\n\n<b>Spécialités :</b>\n\n• Génie des télécommunications\n• Communications sans fil\n• Communications optiques\n• Traitement du signal et de l’image</string>
+
+
+
+
+    <string name="dept_civil">Département de Génie Civil</string>
+    <string name="dept_civil_desc">Se concentre sur la conception, la construction et l’entretien des infrastructures essentielles au développement de la société moderne.\n\n<b>Spécialités :</b>\n\n• Génie civil\n• Génie des structures\n• Géotechnique et mécanique des sols\n• Matériaux et technologies de construction</string>
+
+    <string name="dept_hydraulic">Département d’Hydraulique</string>
+    <string name="dept_hydraulic_desc">Spécialisé dans la gestion durable des ressources en eau et des systèmes hydrauliques.\n\n<b>Spécialités :</b>\n\n• Génie hydraulique\n• Gestion des ressources en eau\n• Génie sanitaire et environnemental\n• Systèmes d’irrigation et de drainage</string>
+
+    <string name="dept_architecture">Département d’Architecture</string>
+    <string name="dept_architecture_desc">Allie créativité, technique et durabilité pour concevoir des espaces bâtis fonctionnels et esthétiques.\n\n<b>Spécialités :</b>\n\n• Conception architecturale\n• Urbanisme\n• Modélisation et design architectural\n• Conservation et restauration du patrimoine</string>
+    <!-- FHC Departments in French -->
+    <string name="dept_drilling">Département de Forage et Mécanique des Chantiers Pétroliers</string>
+    <string name="dept_drilling_desc">Le Département de Forage offre une formation technique de haut niveau pour le secteur amont de l\'industrie pétrolière et gazière. Les étudiants maîtrisent les complexités de l\'exploration et de l\'extraction.\n\n<b>Spécialisations :</b>\n\n• <b>Génie Pétrolier</b>\n• <b>Ingénierie de Forage</b>\n• <b>Ingénierie de Production</b>\n• <b>Ingénierie des Réservoirs</b></string>
+
+    <string name="dept_refining">Département de Raffinage et Pétrochimie</string>
+    <string name="dept_refining_desc">Se concentre sur la transformation des hydrocarbures bruts en produits énergétiques et matières premières chimiques.\n\n<b>Spécialisations :</b>\n\n• <b>Raffinage</b>\n• <b>Pétrochimie</b>\n• <b>Traitement du Gaz</b></string>
+
+    <string name="dept_process_eng">Département de Génie des Procédés</string>
+    <string name="dept_process_eng_desc">Prépare les étudiants à concevoir et gérer des processus de transformation physique et chimique à l\'échelle industrielle.\n\n<b>Spécialisations :</b>\n\n• <b>Pétrochimie</b>\n• <b>Génie des Procédés</b>\n• <b>Génie Chimique</b></string>
+
+    <string name="dept_transport_equip">Département de Transport et Équipements des Hydrocarbures</string>
+    <string name="dept_transport_equip_desc">Assure la logistique, le stockage et l\'infrastructure nécessaires au mouvement mondial des ressources énergétiques.\n\n<b>Spécialisations :</b>\n\n• <b>Transport par Pipeline</b>\n• <b>Transport Maritime</b>\n• <b>Maintenance des Équipements</b>\n• <b>Stockage et Distribution</b></string>
+
+    <!-- FS Departments -->
+    <string name="dept_cs">Département d\'Informatique</string>
+    <string name="dept_cs_desc">Le Département d\'Informatique vise à former des étudiants hautement qualifiés dans les domaines des technologies de l\'information et de la communication. Il offre une base théorique solide soutenue par des travaux pratiques, aidant les étudiants à acquérir des compétences techniques, analytiques et créatives. Il prépare également les diplômés à l\'intégration sur le marché du travail et à la contribution au développement technologique.\n\n<b>Spécialisations :</b>\n\n• <b>Informatique</b>\nCette spécialisation couvre les concepts fondamentaux de l\'informatique, y compris la programmation, les structures de données, les systèmes d\'exploitation et les bases de données. Elle offre aux étudiants une compréhension globale du domaine.\n\n• <b>Systèmes d\'Information</b>\nCe domaine se concentre sur la gestion, l\'organisation et l\'utilisation des données au sein des organisations. Les étudiants apprennent à concevoir et à mettre en œuvre des systèmes d\'information qui soutiennent la prise de décision et améliorent la performance organisationnelle.\n\n• <b>Génie Logiciel</b>\nCette spécialisation est dédiée à la conception, au développement et à la maintenance des systèmes logiciels. Elle met l\'accent sur les méthodologies de développement, la qualité du logiciel et la gestion de projet.\n\n• <b>Réseaux et Systèmes Distribués</b>\nCe domaine traite de la conception, de la gestion et de la sécurité des réseaux informatiques et des systèmes distribués. Les étudiants acquièrent des compétences en communication réseau, en administration système et en technologies distribuées.</string>
+
+    <string name="dept_math">Département de Mathématiques</string>
+    <string name="dept_math_desc">Le Département de Mathématiques offre une éducation rigoureuse en mathématiques pures et appliquées. Il se concentre sur le développement du raisonnement logique, des compétences en résolution de problèmes et de la modélisation mathématique.\n\n<b>Spécialisations :</b>\n\n• <b>Mathématiques</b>\nCouvre les théories et structures mathématiques avancées.\n\n• <b>Mathématiques Appliquées</b>\nSe concentre sur l\'application des méthodes mathématiques dans les sciences et l\'industrie.\n\n• <b>Recherche Opérationnelle</b>\nTraite des techniques d\'optimisation et de prise de décision.</string>
+
+    <string name="dept_physics">Département de Physique</string>
+    <string name="dept_physics_desc">Le Département de Physique explore les lois fondamentales de la nature et leurs applications technologiques.\n\n<b>Spécialisations :</b>\n\n• <b>Physique</b>\nÉtude fondamentale de la matière et de l\'énergie.\n\n• <b>Physique Médicale</b>\nApplication des principes de la physique à la médecine et aux soins de santé.\n\n• <b>Physique des Matériaux</b>\nÉtude des propriétés physiques des matériaux.</string>
+
+    <string name="dept_chemistry">Département de Chimie</string>
+    <string name="dept_chemistry_desc">Le Département de Chimie propose une formation dans l\'étude de la matière, de ses propriétés et de ses transformations.\n\n<b>Spécialisations :</b>\n\n• <b>Chimie</b>\nÉtude générale des principes chimiques.\n\n• <b>Chimie Organique</b>\nÉtude des composés à base de carbone.\n\n• <b>Chimie Analytique</b>\nTechniques d\'identification et de quantification des substances.\n\n• <b>Chimie Physique</b>\nÉtude des bases physiques des systèmes chimiques.</string>
+
+    <string name="dept_biology">Département de Biologie</string>
+    <string name="dept_biology_desc">Le Département de Biologie se concentre sur l\'étude des organismes vivants et de leurs environnements.\n\n<b>Spécialisations :</b>\n\n• <b>Biologie</b>\nÉtude générale de la vie et des organismes vivants.\n\n• <b>Microbiologie</b>\nÉtude des organismes microscopiques.\n\n• <b>Biotechnologie</b>\nUtilisation des systèmes biologiques pour des applications technologiques.\n\n• <b>Écologie et Environnement</b>\nÉtude des relations entre les organismes et leur environnement.</string>
+
+</resources>
